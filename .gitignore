@@ -1,0 +1,5 @@
+# Keep secrets and local editor settings out of git
+.env
+.env.*
+!.env.example
+.vscode/
